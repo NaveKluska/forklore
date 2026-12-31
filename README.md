@@ -1,27 +1,27 @@
-# Forklore
+# Forklo
 
-A shared memory for developers and the AI agents they work with. Forklore collects what is learned during development and gives each agent relevant, up-to-date information for the task in front of it.
+A shared memory for developers and the AI agents they work with. Forklo aims to give each agent relevant, up-to-date information for the task in front of it.
+
+**Planning and design** | [Documentation](docs/README.md) | [Where to resume](PROJECT_HANDOFF.md)
 
 ## The problem
 
 AI agents on the same project often see only part of it. What they need to know is spread across the code, project documents and separate conversations, and it keeps changing. So an agent may repeat an attempt that already failed, follow a decision the team has since replaced, or change code without knowing what else depends on it.
 
-## How it works
+## Proposed design
 
-Forklore links three layers of memory:
+Forklo would link three layers of memory.
 
-- **System Component Memory**: how the system is built and how it actually behaves: each component's role, its dependencies and how it has changed.
-- **Project Memory**: requirements, team decisions and the reasons behind them, which describe how the system is supposed to work.
-- **Agent Memory**: what agents tried, what worked, what failed and under what conditions.
+- **System Component Memory** describes how each component behaves, what it depends on and how it has changed.
+- **Project Memory** captures requirements, team decisions and the reasons behind them.
+- **Agent Memory** records what agents tried, what worked, what failed and under what conditions.
 
-Forklore also tracks changes to the repository and documents. That lets it judge whether past knowledge still applies, show where requirements and actual behavior differ, and warn an agent when its change could affect other components.
+The goal is to use repository and document changes to judge whether past knowledge still applies, show where requirements and actual behavior differ, and warn an agent when its change could affect other components.
 
-## Deliverables
+## Planned deliverables on AWS
 
-- **Web application**: create and manage projects, connect repositories, manage memory and permissions, and ask a built-in AI assistant questions that it answers with links to its sources.
-- **MCP server**: lets development agents read from the shared memory and add findings to it through the Model Context Protocol.
-
-Both run on AWS.
+- A **web application** lets developers create and manage projects, connect repositories, manage memory and permissions, and ask a built-in AI assistant questions that it answers with links to its sources.
+- An **MCP server** lets development agents retrieve permitted context and report findings through the Model Context Protocol. Reporting a finding is separate from changing shared memory.
 
 ## Team
 

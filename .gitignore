@@ -27,3 +27,31 @@ Thumbs.db
 desktop.ini
 .idea/
 .vscode/
+
+# Private working material and meeting exports
+/private/
+[Mm]eetings/
+[Rr]ecordings/
+[Tt]ranscripts/
+*[Tt]ranscript*.txt
+*[Tt]ranscript*.md
+[Mm]eeting-[Nn]otes.md
+[Zz]oom-[Ss]ummary.md
+[Rr]ead.html
+[Ww]hiteboard.jp*g
+Flow-as-saved.html
+Forklore-Flows-*.html
+ASR-words.json
+*.flac
+*.mp3
+*.m4a
+*.ogg
+*.wav
+*.mp4
+*.webm
+
+# Local credentials
+.aws/
+*.key
+*.p12
+*.pfx
